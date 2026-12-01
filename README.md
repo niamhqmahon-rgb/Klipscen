@@ -19,4 +19,4 @@ Open items: real showreel and project thumbnails, WhatsApp, Instagram and privac
 ## Adding portfolio videos and social links
 
 - In `portfolio.html`, each video slot is a `<div class="kc-yt" data-youtube="">`. Put a YouTube link or video ID between the quotes, for example `data-youtube="https://youtu.be/VIDEO_ID"`, and the slot becomes a player. Replace `[Video title]` with the title.
-- The YouTube, TikTok and Instagram buttons in `portfolio.html` use `href="#"` as placeholders: replace each `#` with the profile link.
+- YouTube, TikTok and Instagram link to @Klipscen. The WhatsApp buttons still use `href="#"` as a placeholder.
