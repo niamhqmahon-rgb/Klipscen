@@ -18,6 +18,7 @@
 .k-slider{scrollbar-width:thin;scrollbar-color:#333 transparent}
 .k-pill-dark{transition:background-color .25s ease,box-shadow .25s ease,transform .25s ease}.k-pill-dark:hover,.k-pill-dark:active,.k-pill-dark:focus-visible{background:#262626 !important;color:#ffffff !important;box-shadow:0 10px 28px rgba(0,0,0,.28);transform:translateY(-1px)}
 .k-pill-light{transition:background-color .25s ease,box-shadow .25s ease,border-color .25s ease}.k-pill-light:hover{background:rgba(255,255,255,.72) !important;border-color:rgba(255,255,255,.9) !important;backdrop-filter:blur(12px) saturate(1.3);-webkit-backdrop-filter:blur(12px) saturate(1.3);box-shadow:0 10px 30px rgba(255,255,255,.12),inset 0 1px 0 rgba(255,255,255,.8)}
+@media (max-width: 640px){.k-row{grid-template-columns:40px 1fr !important;column-gap:16px !important}.k-row > p{grid-column:2}.k-row > span.k-ring{grid-row:1}}
 .k-row{transition:background-color .2s ease}.k-row:hover{background:rgba(255,255,255,.02)}
 .k-row:hover .k-ring{background:#a67c2e;border-color:#a67c2e}
 .k-ring{transition:background-color .25s ease,border-color .25s ease}
@@ -81,7 +82,7 @@ details[open] .k-plus{transform:rotate(45deg)}.k-plus{transition:transform .2s e
   </section>
   <section style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 3vw, 40px); box-sizing: border-box; padding-top: 56px">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 24px; align-items: start">
-      <div style="padding: 34px 32px; border-radius: 20px; background: linear-gradient(160deg, #1f1b14 0%, #16130f 100%); border: 1px solid rgba(201,161,78,0.55); box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,236,190,0.08); grid-column: span 2; min-width: 0">
+      <div style="padding: 34px 32px; border-radius: 20px; background: linear-gradient(160deg, #1f1b14 0%, #16130f 100%); border: 1px solid rgba(201,161,78,0.55); box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,236,190,0.08); grid-column: 1 / -1; min-width: 0">
         
           <form id="kc-form" style="display: flex; flex-direction: column; gap: 18px">
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 18px">
